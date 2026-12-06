@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET generated files
+**/bin/
+**/obj/
+
+# Build outputs
+[Dd]ebug/
+[Rr]elease/
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
