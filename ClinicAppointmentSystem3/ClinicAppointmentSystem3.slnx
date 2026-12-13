@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ClinicAppointmentSystem3.BusinesssApi/ClinicAppointmentSystem3.BusinesssApi.csproj" Id="8df9821e-a141-4b9b-85e5-cd98c7a2bd9e" />
+  <Project Path="ClinicAppointmentSystem3.Data/ClinicAppointmentSystem3.Data.csproj" Id="75f696cc-5689-44ab-9ece-369bbe2de941" />
+  <Project Path="ClinicAppointmentSystem3/ClinicAppointmentSystem3.csproj" />
+</Solution>
